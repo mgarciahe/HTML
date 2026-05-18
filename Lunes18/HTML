@@ -1,0 +1,44 @@
+<DOCTYPE html> : indica el estandar del documento
+
+<html lang = "es"> : raiz del documeno y el idio
+
+<head>: metadatos / titulos
+
+<body>
+    
+JERARQUIA:
+
+
+<etiqueta>
+    aca va el conteido de la etiqueta
+</etiqueta>
+
+## texto
+
+**Titulo: <h1> a <h6> de mayor a mejor importnancia
+
+**Parrafor <p> para bloques de texto
+
+    <br> salto de linea
+
+
+    <hr> 
+
+    -------------------
+    
+
+## Comentarios
+`<!-- texto -->`
+
+## resaltado inline
+`<span>`: envuelve texto en línea para referenciarlo a aplicarle estilo puntual
+
+`<p> Este es un texto que contiene un fragmento resaltado usando span</p>`
+<p> Este es un texto que contiene unfragmento resaltado</span> usando span</p>
+
+
+
+-----------------
+<section id="imagenes">
+    <img src="html2.png" width="500" height="500">
+</section>
